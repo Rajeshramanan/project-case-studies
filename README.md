@@ -22,6 +22,8 @@ I used visible inputs and tester reports to narrow a trading bot's behavior into
 | Case study | Focus | Evidence |
 | --- | --- | --- |
 | [Gold Reaper MT5](https://github.com/Rajeshramanan/mt5-gold-reaper-case-study) | Distinguishing observed behavior from assumptions | [Cropped Strategy Tester reports](https://github.com/Rajeshramanan/mt5-gold-reaper-case-study/blob/main/evidence/historical-backtests.md) |
+| [Tappay](case-studies/tappay.md) | Arduino RFID and local Node.js serial troubleshooting | Physical card identifier displayed in a bench test |
+| [She Shield](case-studies/she-shield.md) | ESP32-S3 hardware checks and vibration feedback | LED blink recorded; magnet sensor and motor bench step tested |
 
 ---
 
