@@ -25,6 +25,7 @@ I used visible inputs and tester reports to narrow a trading bot's behavior into
 | [Tappay](case-studies/tappay.md) | Arduino RFID and local Node.js serial troubleshooting | Physical card identifier displayed in a bench test |
 | [She Shield](case-studies/she-shield.md) | ESP32-S3 hardware checks and vibration feedback | LED blink recorded; magnet sensor and motor bench step tested |
 | [Android payment sound box](projects/android-payment-soundbox.md) | Kotlin message filtering and spoken alert text | Debug build and reported unit tests |
+| [Local AI assistant](projects/local-assistant-chat-smoke-test.md) | Windows chat smoke test with Ollama and Qwen3 | Two prompts reproduced an issue with how replies appeared |
 
 ---
 
