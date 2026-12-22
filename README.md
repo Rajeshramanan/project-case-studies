@@ -12,7 +12,7 @@ I document the engineering behind my projects: the problem I worked on, the part
 
 I used visible inputs and tester reports to narrow a trading bot's behavior into specific questions about order placement, stop changes, and exits.
 
-- [Read Part 1: Initial analysis](https://github.com/Rajeshramanan/mt5-gold-reaper-case-study#part-1-of-3-initial-analysis)
+- [Read the Gold Reaper case study: Initial analysis](https://github.com/Rajeshramanan/mt5-gold-reaper-case-study)
 - [View two historical reference backtests](https://github.com/Rajeshramanan/mt5-gold-reaper-case-study/blob/main/evidence/historical-backtests.md)
 
 **Status:** Initial analysis published. Matched replica validation is not yet documented.
