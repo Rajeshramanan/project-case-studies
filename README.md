@@ -27,6 +27,7 @@ I used visible inputs and tester reports to narrow a trading bot's behavior into
 | [Android payment sound box](projects/android-payment-soundbox.md) | Kotlin message filtering and spoken alert text | Debug build and reported unit tests |
 | [Local AI assistant](projects/local-assistant-chat-smoke-test.md) | Windows chat smoke test with Ollama and Qwen3 | Two prompts reproduced an issue with how replies appeared |
 | [Academic accounting prototype](projects/accounting-review-screen.md) | Ledger-entry review interface | March 2026 revisions show optional details below ledger names |
+| [Blood donation management system](projects/blood-donation-management.md) | PHP/MySQL request and donor response prototype | February 2026 revisions show response states and mobile layout |
 
 ---
 
