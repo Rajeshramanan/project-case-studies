@@ -14,4 +14,8 @@ The March revision kept the ledger label and added a line below it for details w
 
 The March 15 repository revisions show the optional details field, its display below the ledger name, and the upload form being hidden in the review state. They show what was implemented in the prototype, not whether every document was interpreted correctly. I’m not claiming that vouchers were imported into Tally, that balances reconciled, or that the prototype was used with real transactions.
 
+## Related publication
+
+R. Rajesh and R. Anitha, [AI-Based Automated Accounting and Receipt Verification System](https://doi.org/10.64388/IREV9I9-1715065), *Iconic Research and Engineering Journals*, 9(9), March 2026, pp. 1027–1030. The coauthored paper documents the larger receipt-verification and accounting-automation design; the prototype evidence above does not independently verify its performance claims.
+
 [Back to the portfolio](../README.md)
