@@ -30,6 +30,8 @@ I used visible inputs and tester reports to narrow a trading bot's behavior into
 | [Blood donation management system](projects/blood-donation-management.md) | PHP/MySQL request and donor response prototype | February 2026 revisions show response states and mobile layout |
 | [Kyra's Closet storefront](projects/kyra-closet-storefront.md) | React storefront and responsive product layouts | November 2025 frontend build and layout revisions |
 
+| [AURA study-planning assistant](projects/ai-study-assistant.md) | Local AI study-planning API prototype | July 2026 browser and API test exposed a session-state mismatch |
+
 ---
 
 Each case study distinguishes work I completed from plans or unverified results.
