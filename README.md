@@ -32,6 +32,7 @@ I used visible inputs and tester reports to narrow a trading bot's behavior into
 | [AURA study-planning assistant](projects/ai-study-assistant.md) | Local AI study-planning API prototype | July 2026 browser and API test exposed a session-state mismatch |
 | [React shopping demo](projects/react-shopping-demo.md) | Frontend state, navigation and portfolio integration | July 2025 React revisions and September routing test |
 | [React and Express notes app](projects/react-express-notes.md) | Frontend and backend integration | August 2025 development logs and deletion test |
+| [India–Malaysia smart cities research](projects/india-malaysia-smart-cities-research.md) | International collaboration and technology policy | 2025 co-authored book chapter, ISBN and college presentation record |
 
 ---
 
