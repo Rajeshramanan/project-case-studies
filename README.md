@@ -34,6 +34,7 @@ I used visible inputs and tester reports to narrow a trading bot's behavior into
 | [React and Express notes app](projects/react-express-notes.md) | Frontend and backend integration | August 2025 development logs and deletion test |
 | [India–Malaysia smart cities research](projects/india-malaysia-smart-cities-research.md) | International collaboration and technology policy | 2025 co-authored book chapter, ISBN and college presentation record |
 | [AI in cybersecurity research](projects/ai-cybersecurity-research.md) | AI-assisted threat detection and its limitations | September 2024 conference presentation verified in college records |
+| [Clothing festival landing page](projects/clothing-festival-landing-page.md) | Early static HTML and deployment-path troubleshooting | March 2025 original page upload and development notes |
 
 ---
 
